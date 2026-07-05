@@ -1,0 +1,28 @@
+# {Project Name}
+
+One or two sentences: what this project is, who it serves, whether it is live in production.
+
+## Stack map
+- **Frontend**: {framework, where it deploys, live URL}
+- **Backend**: {database, auth, functions - name the MCP integration if one is connected}
+- **Payments / Email / Errors**: {Stripe, Resend, Sentry, etc.}
+- Anything with a separately published artifact (browser extension, mobile app) and how it ships
+
+## Hard rules
+List the rules you have corrected Claude on. Each one you write here is a correction you never make again. Examples of the *kind* of rule that belongs:
+- Writing style constraints (banned punctuation, tone, voice reference file)
+- "Never generate X with AI, always use the real assets in {path}"
+- "Never ship mock/placeholder data without saying so"
+- "Run commands/SQL yourself via {tool}; never ask me to paste results"
+- Process: plan first, feature branches, what "done" requires (tests, smoke check, production verification)
+- When a bug fix fails twice, stop and replan from scratch instead of iterating
+
+## Conventions
+- Where plans/handoffs/docs live and their naming pattern
+- Env var names (never values), which accounts/keys exist and must not be mixed
+- Available slash commands and what they are for
+
+---
+Keep this file under ~40 lines. Rules and facts only - no philosophy, no boilerplate.
+Rules live here; CURRENT STATE lives in HANDOVER.md (updated via the handoff skill).
+Delete this footer and all placeholder text.
